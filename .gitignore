@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+wifi.txt
+
+# Credentials and tokens
+references/creds.json
+references/creds_MIF.json
+references/token_*.json
+
+# Database with user data
+access_control.db
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
